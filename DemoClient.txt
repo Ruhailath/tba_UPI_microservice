@@ -1,0 +1,4 @@
+✅ Client registered successfully!
+Client ID: CLI_771b7a652800
+API Key (store securely): e4VzTmYnJp/s8Rll3JELrBZjjCtCnr5zxB/lYTdagL8=
+Merchant VPA: merchant@axisbank

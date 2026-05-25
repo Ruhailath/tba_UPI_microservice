@@ -1,0 +1,30 @@
+info:
+  name: generateLink
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://upi.local/upi/generate-link
+  headers:
+    - name: X-Client-Id
+      value: CLI_771b7a652800
+    - name: X-API-Key
+      value: e4VzTmYnJp/s8Rll3JELrBZjjCtCnr5zxB/lYTdagL8=
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "payer_name": "Aneruth",
+        "amount": 1.00,
+        "notes": "Order #INV-2026-003"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
